@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Ai chatbot</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div class="app">
+  <header>
+    <div class="logo">💙</div>
+    <div class="brand">
+      <h2>HealthCare AI</h2>
+      <p>Your Health Awareness Assistant</p>
+    </div>
+    <span class="status">● Online</span>
+  </header>
+
+  <main>
+    <div class="welcome">
+      <h1>Hello! 👋</h1>
+      <p>How can I help you stay healthy today?</p>
+    </div>
+
+    <h3>Explore Health Topics</h3>
+
+    <div class="topics">
+      <button onclick="ask('Give me nutrition tips')">🥗 Nutrition</button>
+      <button onclick="ask('Give me fitness tips')">🏃 Fitness</button>
+      <button onclick="ask('How can I improve my sleep?')">😴 Sleep</button>
+      <button onclick="ask('Give me personal hygiene tips')">🧼 Hygiene</button>
+      <button onclick="ask('Give me mental wellness tips')">🧠 Mental Wellness</button>
+      <button onclick="ask('Give me general health tips')">❤️ General Health</button>
+    </div>
+
+    <section class="chat">
+      <div class="chat-header">
+        <h3>💬 Chat with HealthCare AI</h3>
+        <button class="clear-btn" onclick="clearChat()">
+          Clear Chat
+        </button>
+      </div>
+
+      <div id="messages" aria-live="polite">
+        <div class="bot message">
+          Hello! I am your health awareness assistant.
+          Ask me anything about healthy living.
+        </div>
+      </div>
+
+      <div class="input-area">
+        <input
+          id="userInput"
+          type="text"
+          placeholder="Type your health question..."
+        />
+        <button id="sendBtn" onclick="sendMessage()">Send</button>
+      </div>
+    </section>
+
+    <p class="notice">
+      Disclaimer: This chatbot provides general health awareness,
+      not medical diagnosis or treatment.
+    </p>
+  </main>
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
